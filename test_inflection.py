@@ -8,6 +8,8 @@ import inflection
 TestParameters = typing.Tuple[typing.Tuple[str, str], ...]
 
 SINGULAR_TO_PLURAL: TestParameters = (
+    ("gas", "gases"),
+    ("noble gas", "noble gases"),
     ("search", "searches"),
     ("switch", "switches"),
     ("fix", "fixes"),
